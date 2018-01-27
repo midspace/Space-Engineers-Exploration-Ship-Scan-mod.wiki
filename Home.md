@@ -1,7 +1,8 @@
-Welcome to the Space-Engineers-Exploration-Ship-Scan-mod wiki!
+# Welcome to the Space-Engineers-Exploration-Ship-Scan-mod wiki!
 
 Note, that the Wiki documentation is new, and will be expanded upon progressively.<br/>
 Also, this wiki can currently be updated by anyone.<br/>
+
 
 
 ***
@@ -17,7 +18,7 @@ Any ships with cubes that are owned will be ignored.
 
 ***
 
-Requirements<br/>
+### Requirements<br/>
 Pilot a ship or station with an active Radio Antenna with Broadcast On.<br/>
 You cannot be a passenger.<br/>
 The Radio Antenna must be under your control. Either you own it, or it is shared by your faction.<br/>
@@ -25,39 +26,47 @@ The maximum scan range is restricted by the range of your Radio Antenna. If you 
 
 ***
 
-Usage:
+### Usage:
 In game, press Enter to open the Chat command.<br/>
-And type "/scan", and press Enter.<br/>
-Or type "/scan 5000", and press Enter, to specify a minimum scan radius. Anything closer than the specified value will not be displayed.
+And type `/scan`, and press Enter.<br/>
+Or type `/scan 5000`, and press Enter, to specify a minimum scan radius. Anything closer than the specified value will not be displayed.
 
 ***
 
-Commands:
-<table>
-<tr><td>/scan &lt;Min Range&gt;</td><td>Opens a new dialog with all results displayed.<br/>
+### Commands:
+
+<b>Command: `/scan <Min Range>`</b><br/>
+> Opens a new dialog with all scan [[results|Home#results]] displayed.<br/>
 Results will be ordered by ascending distance.<br/>
-Min Range is optional.</td></tr>
+Min Range is optional.<br/>
 
-<tr><td>/scan2 &lt;Min Range&gt;</td><td>The old method of scanning.<br/>
+<b>Command: `/scan2 <Min Range>`</b><br/>
+> The old method of scanning.<br/>
 Results will be displayed in the chat box on your HUD, and ordered by descending distance.<br/>
-Min Range is optional.</td></tr>
+Min Range is optional.<br/>
 
-<tr><td>/track #&lt;number&gt;</td><td>Sets the objective at the top of the HUD, to track the specified exploration derelict.<br/>
+<b>Command: `/track #<number>`</b><br/>
+> Sets the objective at the top of the HUD, to track the specified exploration derelict.<br/>
 When you scan for derelicts, a number on the left hand side will be provided. Simply use that number to track it.<br/>
-ie., "/track #2"<br/>
+ie, `/track #2`<br/>
 If a derelict is moving, tracking an object will lead you to the last known position that you scanned at. You will need to rescan and track it again to find it's new position.<br/>
-Tracking will automatically canel when you exit the cockpit.</td></tr>
+Tracking will automatically cancel when you exit the cockpit.<br/>
 
-<tr><td>/ignore</td><td>Ignores the specified mass type. Names can be abbreviated to the first few characters.<br/>
+<b>Command: `/ignore <type>`</b><br/>
+> Ignores the specified mass type. Names can be abbreviated to the first few characters.<br/>
 usage: /ignore &lt;Unknown|Junk|Tiny|Small|Large|Huge|Enormous|Ridiculous&gt; &lt;On|Off&gt;<br/>
-ie. /ignore unkno on</td></tr>
+ie, `/ignore unkno on`<br/>
 
-<tr><td>/scan3 &lt;Min Range&gt;</td><td>Scan results will be added to player GPS coordinates. Results are cumulative, so old out of range results will not be removed. New derelicts will be added to existing GPS coordinates. GPS coordinates can be removed manually from your list however.<br/>
-Min Range is optional.</td></tr>
+<b>Command: `/scan3 <Min Range>`</b><br/>
+> Scan results will be added to player GPS coordinates. Results are cumulative, so old out of range results will not be removed. New derelicts will be added to existing GPS coordinates. GPS coordinates can be removed manually from your list however.<br/>
+Min Range is optional.<br/>
 
-<tr><td>/scanclear</td><td>Clears all GPS scan results.</td></tr>
-</table>
-Results<br/>
+<b>Command: `/scanclear`</b><br/>
+> Clears all GPS scan results.<br/>
+
+***
+
+### Results<br/>
 Results will be displayed in order of range, along with an estimated mass and heading.<br/>
 <table>
 <tr><td>
@@ -67,8 +76,6 @@ Results will be displayed in order of range, along with an estimated mass and he
 Scan range: 50000m : 3 derelict masses detected.<br/>
 </td></tr>
 </table>
-
-***
 
 Range (rn) range is displayed in meters, distance to you the player (not the antenna).<br/>
 Elevation (el) is displayed in degrees. -pitch down, or +pitch up.<br/>

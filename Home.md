@@ -18,6 +18,36 @@ Any ships with cubes that are owned will be ignored.
 
 ***
 
+### Mod Compatibility
+The `/track` command is not compatible with other mods that actively use the mission text at the top of the HUD.<br/>
+Tracking will immediately cancel if it detects another mod updating the hud text.<br/>
+Mods such as:<br/>
+* [GPS and Waypoints](http://steamcommunity.com/sharedfiles/filedetails/?id=363037395) mod. Turn off the GPS information by using the `/wp position` command twice.
+* [Frontier Economy (Adds money and Trade)](http://steamcommunity.com/sharedfiles/filedetails/?id=504209260) mod. Turn off their information by using the `/hud off` command.
+
+***
+
+### Known Issues
+The common issue is, the Visual range set for the game.<br/>
+Ships and stations are only dynamically generated when they are inside of the visual range which is at a default of 20km.
+This significantly reduces the chances of spotting one visually or having the /scan detect it.<br/>
+If you computer can handle it, then I suggest increasing the Visual range, otherwise even if you increase your antenna range to 50km, you will not detect any dynamically created ships within the 20km Visual range.<br/>
+
+***
+
+### Adding mods to your game
+1. Go to Steam Workshop, select mods (right part of screen), subscribe to mods you want.
+1. Start Space Engineers.
+1. Select New Game or Load game.
+1. Go to Edit Settings.
+1. Click "Mods" button.
+1. Double-click mods you want to have active for current world, which should add them to the list on the right.
+1. Start the game!
+
+***
+
+# Player Guide
+
 ### Player Requirements<br/>
 Pilot a ship or station with an active Radio Antenna with Broadcast On.<br/>
 You cannot be a passenger.<br/>
@@ -87,7 +117,7 @@ Azimuth (az) is displayed in degrees. -yaw left, +yaw right.<br/>
 
 ***
 
-Understanding Ship navigation
+### Understanding Ship navigation
 Azimuth and elevation are angles used to define the apparent position of an object in space, relative to a specific observation point. Usually the observer, in this case the player (and the player's crosshair).
 
 The azimuth (az) angle is the compass bearing, relative to true north. In this case, the current direction that the player is facing. As seen from above the observer, compass bearings are measured clockwise in positive degrees from north.<br/> Azimuth angles can thus range from 0 degrees (north) through +90 (east), +/-180 (south), -90 (west).<br/>
@@ -95,3 +125,4 @@ In aeronautics to turn a craft in this direction is commonly called Yaw. Ie., to
 
 The elevation (el) angle, also called the attitude, of an observed object is determined by first finding the compass bearing on the horizon relative to true north, and then measuring the angle between that point and the object, from the reference frame of the observer. Elevation angles for objects above the horizon range from 0 (on the horizon) up to 90 degrees (at the zenith). The range of the elevation coordinate is extended downward from the horizon to -90 degrees (the nadir).<br/>
 In aeronautics to turn a craft in this direction is commonly called Pitch. Ie., to Pitch your craft up and down.
+

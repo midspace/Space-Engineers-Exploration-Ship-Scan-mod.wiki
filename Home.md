@@ -36,13 +36,13 @@ Or type `/scan 5000`, and press Enter, to specify a minimum scan radius. Anythin
 ### Chat Commands:
 
 <b>Command: `/scan <Min Range>`</b><br/>
-> Opens a new dialog with all [[scan results|wiki#scan-results]] displayed.<br/>
+> Opens a new dialog with all [[scan results|Home#scan-results]] displayed.<br/>
 Results will be ordered by ascending distance.<br/>
 Min Range is optional.<br/>
 
 <b>Command: `/scan2 <Min Range>`</b><br/>
 > The old method of scanning.<br/>
-[[Scan results|wiki#scan-results]] will be displayed in the chat box on your HUD, and ordered by descending distance.<br/>
+[[Scan results|Home#scan-results]] will be displayed in the chat box on your HUD, and ordered by descending distance.<br/>
 Min Range is optional.<br/>
 
 <b>Command: `/track #<number>`</b><br/>

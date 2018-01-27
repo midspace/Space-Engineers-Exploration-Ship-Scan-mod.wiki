@@ -18,7 +18,7 @@ Any ships with cubes that are owned will be ignored.
 
 ***
 
-### Requirements<br/>
+### Player Requirements<br/>
 Pilot a ship or station with an active Radio Antenna with Broadcast On.<br/>
 You cannot be a passenger.<br/>
 The Radio Antenna must be under your control. Either you own it, or it is shared by your faction.<br/>
@@ -33,16 +33,16 @@ Or type `/scan 5000`, and press Enter, to specify a minimum scan radius. Anythin
 
 ***
 
-### Commands:
+### Chat Commands:
 
 <b>Command: `/scan <Min Range>`</b><br/>
-> Opens a new dialog with all scan [[results|Home#results]] displayed.<br/>
+> Opens a new dialog with all [[scan results|wiki#scan-results]] displayed.<br/>
 Results will be ordered by ascending distance.<br/>
 Min Range is optional.<br/>
 
 <b>Command: `/scan2 <Min Range>`</b><br/>
 > The old method of scanning.<br/>
-Results will be displayed in the chat box on your HUD, and ordered by descending distance.<br/>
+[[Scan results|wiki#scan-results]] will be displayed in the chat box on your HUD, and ordered by descending distance.<br/>
 Min Range is optional.<br/>
 
 <b>Command: `/track #<number>`</b><br/>
@@ -54,11 +54,15 @@ Tracking will automatically cancel when you exit the cockpit.<br/>
 
 <b>Command: `/ignore <type>`</b><br/>
 > Ignores the specified mass type. Names can be abbreviated to the first few characters.<br/>
-usage: /ignore &lt;Unknown|Junk|Tiny|Small|Large|Huge|Enormous|Ridiculous&gt; &lt;On|Off&gt;<br/>
+usage: `/ignore <Unknown|Junk|Tiny|Small|Large|Huge|Enormous|Ridiculous> <On|Off>`<br/>
 ie, `/ignore unkno on`<br/>
+`/ignore tiny on`<br/>
+`/ignore huge off`<br/>
 
 <b>Command: `/scan3 <Min Range>`</b><br/>
-> Scan results will be added to player GPS coordinates. Results are cumulative, so old out of range results will not be removed. New derelicts will be added to existing GPS coordinates. GPS coordinates can be removed manually from your list however.<br/>
+> Scan results will be added to player GPS coordinates.<br/>
+Results are cumulative, so old out of range results will be updated but not be removed.<br/>
+New derelicts will be added to existing GPS coordinates. GPS coordinates can be removed manually from your list however.<br/>
 Min Range is optional.<br/>
 
 <b>Command: `/scanclear`</b><br/>
@@ -66,7 +70,7 @@ Min Range is optional.<br/>
 
 ***
 
-### Results<br/>
+### Scan Results<br/>
 Results will be displayed in order of range, along with an estimated mass and heading.<br/>
 <table>
 <tr><td>

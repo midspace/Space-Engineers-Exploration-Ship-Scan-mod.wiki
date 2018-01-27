@@ -126,3 +126,4 @@ In aeronautics to turn a craft in this direction is commonly called Yaw. Ie., to
 The elevation (el) angle, also called the attitude, of an observed object is determined by first finding the compass bearing on the horizon relative to true north, and then measuring the angle between that point and the object, from the reference frame of the observer. Elevation angles for objects above the horizon range from 0 (on the horizon) up to 90 degrees (at the zenith). The range of the elevation coordinate is extended downward from the horizon to -90 degrees (the nadir).<br/>
 In aeronautics to turn a craft in this direction is commonly called Pitch. Ie., to Pitch your craft up and down.
 
+![](https://github.com/midspace/Space-Engineers-Exploration-Ship-Scan-mod/blob/master/documentation/scan_mod_ship_navigation.jpg)
